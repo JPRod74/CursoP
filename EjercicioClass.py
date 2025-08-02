@@ -24,4 +24,4 @@ if __name__ == "__main__":
     NumeroAEvaluar.EvaluacionNumero()
     TotalGeneral = NumeroAEvaluar.Suma(1)
     print (f"La Suma Total es : {TotalGeneral}")
-    print("Nueva Linea")
+    print("Nueva Lineas")
